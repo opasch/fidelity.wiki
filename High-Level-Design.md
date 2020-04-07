@@ -1,4 +1,4 @@
-# This document describes a proof of concept for a low cost autonomous IOT and blockchain based retail experience.# 
+# This document describes a proof of concept for a low cost autonomous IOT and blockchain based retail experience. 
 
 The concept is that the retail client should be able to have a totally autonomous buying experience into the retail store.
 
@@ -9,7 +9,7 @@ In an initial version of this POC we’d probably focus on only one store depart
 
 Unless the customer places the products outside his shopper again the product should be considered bought at the moment the client leaves the retail store.
 
-# The fidelity card system:# 
+# The fidelity card system:
 
 One initial idea regarding the blockchain should be the implementation of a blockchain based fidelity card system. 
 
@@ -26,7 +26,7 @@ The larger the network the safer it will be but in the same time the overhead du
 This has to be further investigated but if we manage to take the maximum possible advantage by the usage of smart contracts even the software, application layer, could be distributed and then not centralized, safer and less exposed to attacks like DDOS or hacking.
 The blockchain can allow a better compliance with the GDPR and the privacy laws in general because the information that are stored into it can be better controlled and certain data not even belong to the blockchain itself but could be stored into the end customer platform like the private keys stored into the mobile phone browsers cookies.
 
-# How the fidelity concept should work:# 
+# How the fidelity concept should work: 
 
 Our current idea is to use one single points based system based on a ERC20 Ethereum token with zero transaction costs.
 Every end user will have access to PWA based application which will be the wallet that will contain the tokens.
@@ -47,5 +47,5 @@ This should be freely created using a tool that allows multiple actions to be se
 
 We could include the ability from the end customer point of view to know the availability on his wallet of tokens using alexa or google home together with other features like the shops that currently have offers or are adhering to the network.
 
-# Social network integration:# 
+# Social network integration:
 If a final customer allows social integration (follow the merchant page), put likes on instagram etc… we should allow further integration with that.
