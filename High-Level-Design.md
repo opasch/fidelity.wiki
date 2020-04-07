@@ -1,4 +1,4 @@
-# This document describes a POC (Proof of Concept) for a low cost autonomous IOT and blockchain based retail experience.# 
+# This document describes a proof of concept for a low cost autonomous IOT and blockchain based retail experience.# 
 
 The concept is that the retail client should be able to have a totally autonomous buying experience into the retail store.
 
