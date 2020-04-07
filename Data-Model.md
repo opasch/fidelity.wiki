@@ -1,6 +1,7 @@
-In this document we describe the Data Model for carts and payloads sent from merchants to the public API.
+In this document we describe the model for payloads sent from merchants to the public API.
+This payload represents a cart and contains details about the merchant's client.  
 
-An example of this payload can be:
+An example of this payload is:
 
 ```
 {
