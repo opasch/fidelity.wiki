@@ -1,0 +1,1 @@
+This [diagram](https://app.diagrams.net?lightbox=1&highlight=0000ff&edit=_blank&layers=1&nav=1&page-id=FOAHg3Yj8ZNjna6Bez6r&title=Fidelity#Uhttps%3A%2F%2Fdrive.google.com%2Fuc%3Fid%3D1GV91vswV8KxUseKgji2qNYTZMpVlqg4c%26export%3Ddownload) show the components of the current design.
