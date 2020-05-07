@@ -5,6 +5,7 @@ An example of this payload is:
 
 ```
 {
+  "merchant_id": "1234",
   "cart_id": "9roj8f70TUEU",
   "client_address": "0xab96032f5a7Efe3F95622c5B9D98D50F96a91756",
   "total_items": 3,
