@@ -29,7 +29,7 @@ http://164.68.126.56:5000/index.html#/Rule/FidelityRulexWeb_Api_V1_RuleControlle
         `"key": "total_items",`
         `"value": "1"`
       `}`
-Where, Operation can be "eq", "lt", "gt" and "key" any of the parameters on the event root.
+Where, Operation can be `"eq"`, `"lt"`, `"gt"` and `"key"` any of the parameters on the event root.
 
 ## set Creation
 
